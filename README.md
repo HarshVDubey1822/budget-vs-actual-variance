@@ -1,65 +1,52 @@
 # Budget vs Actual Variance Analysis
 
-**Personal practice project on public data.** Not client work and not employment. This is the variance report a finance or business analyst builds every month: budget on one side, actual spend on the other, and a clear list of where the two drift apart and why.
+Personal practice project on public data. Not client work, not employment.
 
-## Problem
+The finding that surprised me is a reporting gap, not a variance. Half the lines in this file carry no budget at all, and they still carry spend: 28,473 lines, 49.1% of the file, $175.0M. Any utilisation report built on this dataset silently drops that money, because you can't divide by a budget that isn't there.
 
-An approved budget is a plan, not a forecast. The useful question is not "did we spend the money" but "which departments, expense categories and programs moved away from plan, by how much, and is the drift one big line or a hundred small ones". This project answers that for one full fiscal year of a real city budget.
+## The numbers
 
-## Data
+The city spent $7,762.5M of a $8,104.7M budget. That's 95.8% utilisation and $-342.2M under plan overall.
 
-- **Dataset:** City of Austin, *Program Budget Operating Budget vs Expense Raw Data*, 57,996 rows and 19 columns, dataset `g5k8-8sud`.
-- **Source:** <https://datahub.austintexas.gov/resource/g5k8-8sud>, published on the City of Austin open data portal.
-- **Grain:** one row per department x fund x program x activity x unit x expense category, with the approved budget and the expenditure booked against it.
-- **Coverage in this extract:** fiscal year 2026, through quarter 4. One year only, which matters for Limits.
-- **Currency:** USD.
+The headline hides both directions. 7,204 budgeted lines finished over budget, by $399.9M in total. Under plan on the whole and over on seven thousand lines is normal for a budget this size, but it means the headline is useless on its own.
 
-## Approach
+Austin Energy is the biggest department by budget: $1,387.4M, spending $1,320.6M, which is 90.0% of its budgeted lines.
 
-1. Load the file and check that `key` is unique (57,996 lines, no duplicates).
-2. Force `budget` and `expenditures` to numbers and count the two problems the file actually has: **28,473 lines (49.1%) carry no budget**, and **851 lines carry negative expenditure** (reversals).
-3. Split the file into two consistent views: every line for totals, and budgeted lines only for utilisation, so a division by zero never quietly becomes a zero.
-4. Aggregate variance and utilisation by department, expense category and program, and rank by absolute variance so the biggest drift sits at the top regardless of direction.
-5. Run the same aggregations in SQL (`queries.sql`) and compare with the pandas output; the script fails if they disagree. All 6 checks pass.
+The widest single drift is Regular wages - full-time. Budget $1,096.1M, spend $812.6M, variance $-283.5M.
 
-## Findings
+By program, Support Services moves furthest from plan: $535.4M budget, $463.0M spend, $-72.4M variance, 74.2% utilisation.
 
-- **The city spent $7,762.5M of a $8,104.7M budget: 95.8% utilisation, $-342.2M under plan overall.** That headline hides both directions: 7,204 budgeted lines finished over budget, by $399.9M in total.
-- **28,473 lines (49.1% of the file) have no budget at all, yet carry $175.0M of spend.** That spend can never appear in a utilisation report, which is the single biggest reporting gap in this dataset.
-- **Austin Energy is the largest department by budget** at $1,387.4M, spending $1,320.6M (90.0% of its budgeted lines).
-- **The widest drift is in Regular wages - full-time:** budget $1,096.1M, spend $812.6M, a variance of $-283.5M.
-- **At program level, Support Services moves furthest from plan:** budget $535.4M, spend $463.0M, variance $-72.4M (74.2% utilisation).
-- **Unbudgeted spend is concentrated.** Enterprise Debt Svc & Reserve books $55.0M on lines with no budget, 9.9% of everything it spends.
+Unbudgeted spend isn't spread evenly either. Enterprise Debt Svc & Reserve books $55.0M on lines with no budget, 9.9% of everything it spends.
 
-## Limits
+## What's in the file
 
-- **One fiscal year, one quarter snapshot.** The extract covers FY2026 through Q4. There is no prior year in this pull, so nothing here is a trend and nothing forecasts year-end.
-- **Variance is not over-spending by itself.** A negative variance can mean underspend, a delayed hire, or an accounting reclass; the data carries no narrative, so the numbers say where to look, not why.
-- **Utilisation is only computed where a budget exists.** Half the file has none, so department utilisation rates describe the budgeted half of that department's money, not all of it.
-- **851 lines carry negative expenditure** (credits or reversals). They are included because removing them would overstate spend, but they make small categories jumpy.
-- **Budget figures are as published.** Re-appropriations and amendments during the year are not visible here.
+City of Austin, *Program Budget Operating Budget vs Expense Raw Data*: 57,996 rows, 19 columns, dataset `g5k8-8sud` on the city's open data portal (<https://datahub.austintexas.gov/resource/g5k8-8sud>). One row per department x fund x program x activity x unit x expense category, with the approved budget and the expenditure booked against it. Fiscal year 2026, through quarter 4, USD.
 
-## Files
+Two data problems worth naming before any analysis: 28,473 lines (49.1%) carry no budget, and 851 lines carry negative expenditure, which are credits or reversals.
 
-| File | What it is |
-| --- | --- |
-| `fetch_data.py` | Downloads the raw CSV into `data/` and prints its SHA-256 |
-| `analysis.py` | Cleans the data, computes every figure, draws the charts, builds the dashboard and writes this README |
-| `queries.sql` | The six SQL queries behind the findings, executed and checked by `analysis.py` |
-| `charts/01-utilisation-by-department.png` ... `04-unbudgeted-spend-by-department.png` | The four static charts |
-| `dashboard.html` | Self-contained interactive dashboard (Chart.js embedded, works offline) |
-| `outputs/metrics.json` | Every number in this README, machine-readable |
-| `explainer.md` | 150-word spoken walkthrough for an interview |
+## Steps
 
-## Reproduce
+Checked `key` is unique (57,996 lines, no duplicates). Forced `budget` and `expenditures` to numbers. Split the file into two consistent views: every line for totals, budgeted lines only for utilisation, so a division by zero never quietly becomes a zero. Aggregated variance and utilisation by department, expense category and program, ranked by absolute variance so the biggest drift sits at the top whatever its direction.
+
+Then the same aggregations in SQL (`queries.sql`), compared with the pandas output. The script fails if they disagree. All 6 checks pass.
+
+## Running it
 
 ```bash
 python fetch_data.py
 python analysis.py
 ```
 
-Python 3.10+ with pandas, numpy and matplotlib. `analysis.py` stops with an assertion error if the SQL and pandas numbers disagree.
+Python 3.10+ with pandas, numpy and matplotlib. `analysis.py` writes the four charts, `dashboard.html` and this README from `outputs/metrics.json`; `queries.sql` has the six queries behind the findings. The dashboard embeds Chart.js and opens offline, with department and expense-category filters over the same aggregates. `explainer.md` is a 150-word walkthrough.
 
-## Dashboard
+## Limits
 
-`dashboard.html` embeds Chart.js and opens with no network. The department and expense-category filters recompute the four tiles and four charts from the same aggregates as `outputs/metrics.json`.
+One fiscal year, one snapshot at Q4. No prior year in this pull, so nothing here is a trend and nothing forecasts year-end.
+
+Variance is not overspending by itself. A negative variance can be underspend, a delayed hire, or an accounting reclass. The data carries no narrative, so these numbers say where to look, not why.
+
+Utilisation only exists where a budget does. With half the file having none, a department's utilisation rate describes the budgeted half of its money, not all of it. That's why the $175.0M gets its own line in the findings.
+
+The 851 lines with negative expenditure stay in, because dropping them would overstate spend. They do make small categories jumpy.
+
+Budgets are as published. Re-appropriations and amendments during the year aren't visible here.
