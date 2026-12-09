@@ -297,13 +297,13 @@ spec = {
     ],
     "charts": [
         {"id": "dept", "title": "Utilisation by department", "group": "department_name", "kind": "rate",
-         "limit": 15, "rotate": 30, "note": "Top 15 departments by spend in the current filter."},
+         "limit": 15, "rotate": 30, "note": "The 15 departments with the highest utilisation in the current filter."},
         {"id": "cat", "title": "Variance by expense category (USD)", "group": "expense_name", "kind": "diff",
-         "limit": 12, "rotate": 30, "note": "Spend minus budget. Negative means under plan."},
+         "limit": 12, "rotate": 30, "note": "Spend minus budget for the 12 categories furthest from plan. Negative means under plan."},
         {"id": "prog", "title": "Programs furthest from plan (USD)", "group": "program_bucket", "kind": "diff",
-         "limit": 10, "rotate": 30, "note": "The 15 largest programs are named; the rest are pooled."},
+         "limit": 10, "rotate": 30, "note": "The 10 buckets furthest from plan. Smaller programs are pooled into 'Other programs'."},
         {"id": "spend", "title": "Spend by expense category (USD)", "group": "expense_name", "kind": "events",
-         "limit": 12, "rotate": 30},
+         "limit": 12, "rotate": 30, "note": "The 12 largest categories by spend. Lines with no budget still appear."},
     ],
 }
 size = render_dashboard(ROOT / "dashboard.html", spec, rows, ensure_chartjs(ROOT), accent="#5b4b8a")
