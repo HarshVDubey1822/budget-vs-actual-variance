@@ -1,0 +1,708 @@
+{
+  "dataset": {
+    "name": "City of Austin - Program Budget Operating Budget vs Expense Raw Data",
+    "rows": 57996,
+    "columns": 19,
+    "source": "https://datahub.austintexas.gov/resource/g5k8-8sud",
+    "licence": "City of Austin open data portal, published for public use",
+    "currency": "USD"
+  },
+  "data_quality": {
+    "rows": 57996,
+    "fiscal_years": [
+      2026
+    ],
+    "quarters": [
+      4
+    ],
+    "zero_budget_lines": 28473,
+    "zero_budget_share_pct": 49.1,
+    "spend_without_budget": 174983985.10000002,
+    "negative_expenditure_lines": 851,
+    "negative_expenditure_total": -371486970.60999995,
+    "negative_budget_lines": 1243,
+    "departments": 63,
+    "programs": 198,
+    "expense_categories": 509
+  },
+  "totals": {
+    "total_budget": 8104696986.95,
+    "total_spend": 7762466526.14,
+    "net_variance": -342230460.81,
+    "utilisation_pct": 95.78,
+    "over_budget_lines": 7204,
+    "overrun_total": 399935685.19
+  },
+  "by_department": [
+    {
+      "group": "Austin Energy",
+      "budget": 1387413181.0,
+      "spend": 1320649433.29,
+      "variance": -66763747.71000004,
+      "utilisation_pct": 90.0,
+      "unbudgeted_spend": -76609333.6
+    },
+    {
+      "group": "Austin Water",
+      "budget": 895344702.0,
+      "spend": 845594525.89,
+      "variance": -49750176.110000014,
+      "utilisation_pct": 90.6,
+      "unbudgeted_spend": 18760720.740000002
+    },
+    {
+      "group": "Austin Aviation",
+      "budget": 650840976.0,
+      "spend": 770415931.77,
+      "variance": 119574955.76999998,
+      "utilisation_pct": 114.7,
+      "unbudgeted_spend": 9017401.459999999
+    },
+    {
+      "group": "Enterprise Debt Svc & Reserve",
+      "budget": 576232647.0,
+      "spend": 553679457.1,
+      "variance": -22553189.899999976,
+      "utilisation_pct": 86.5,
+      "unbudgeted_spend": 54974884.47
+    },
+    {
+      "group": "Austin Police",
+      "budget": 528637858.0,
+      "spend": 522034310.65,
+      "variance": -6603547.350000024,
+      "utilisation_pct": 83.1,
+      "unbudgeted_spend": 41714600.18
+    },
+    {
+      "group": "Nondepartmental Revenue/Expenses",
+      "budget": 439874669.0,
+      "spend": 439448331.34000003,
+      "variance": -426337.6599999666,
+      "utilisation_pct": 99.9,
+      "unbudgeted_spend": 0.0
+    },
+    {
+      "group": "Austin Human Resources",
+      "budget": 385842777.0,
+      "spend": 401045141.18,
+      "variance": 15202364.180000007,
+      "utilisation_pct": 102.5,
+      "unbudgeted_spend": -48153887.13
+    },
+    {
+      "group": "G O Debt Service",
+      "budget": 283886060.0,
+      "spend": 277112750.69,
+      "variance": -6773309.310000002,
+      "utilisation_pct": 97.6,
+      "unbudgeted_spend": 0.0
+    },
+    {
+      "group": "Austin Convention Center",
+      "budget": 279684067.0,
+      "spend": 250486391.65,
+      "variance": -29197675.349999994,
+      "utilisation_pct": 87.6,
+      "unbudgeted_spend": 3692822.92
+    },
+    {
+      "group": "Austin Fire",
+      "budget": 269946011.0,
+      "spend": 275165270.16,
+      "variance": 5219259.160000026,
+      "utilisation_pct": 83.9,
+      "unbudgeted_spend": 33723788.35
+    },
+    {
+      "group": "Austin Transportation & Public Works",
+      "budget": 244743306.0,
+      "spend": 223122103.44,
+      "variance": -21621202.560000002,
+      "utilisation_pct": 82.4,
+      "unbudgeted_spend": 11281464.39
+    },
+    {
+      "group": "Austin Energy CIPs",
+      "budget": 223938407.0,
+      "spend": 166290000.0,
+      "variance": -57648407.0,
+      "utilisation_pct": 74.3,
+      "unbudgeted_spend": 0.0
+    },
+    {
+      "group": "Austin Parks & Recreation",
+      "budget": 157486780.0,
+      "spend": 149275644.92,
+      "variance": -8211135.080000013,
+      "utilisation_pct": 84.0,
+      "unbudgeted_spend": 7543906.96
+    },
+    {
+      "group": "Austin Financial Services",
+      "budget": 152459876.0,
+      "spend": 140754725.08,
+      "variance": -11705150.919999987,
+      "utilisation_pct": 87.2,
+      "unbudgeted_spend": -3769073.65
+    },
+    {
+      "group": "Austin-Travis County Emergency Medical Services",
+      "budget": 151269631.0,
+      "spend": 148149911.59,
+      "variance": -3119719.4099999964,
+      "utilisation_pct": 82.8,
+      "unbudgeted_spend": 14025457.86
+    },
+    {
+      "group": "Austin Resource Recovery",
+      "budget": 146784957.0,
+      "spend": 136787683.69,
+      "variance": -9997273.310000002,
+      "utilisation_pct": 86.4,
+      "unbudgeted_spend": 7372597.89
+    },
+    {
+      "group": "Austin Technology Services",
+      "budget": 145666595.0,
+      "spend": 132723512.9,
+      "variance": -12943082.099999994,
+      "utilisation_pct": 83.1,
+      "unbudgeted_spend": 5550162.36
+    },
+    {
+      "group": "Austin Watershed Protection",
+      "budget": 128523125.0,
+      "spend": 119069721.48,
+      "variance": -9453403.519999996,
+      "utilisation_pct": 82.4,
+      "unbudgeted_spend": 8811914.7
+    },
+    {
+      "group": "Austin Development Services",
+      "budget": 110741037.0,
+      "spend": 100074524.91,
+      "variance": -10666512.090000004,
+      "utilisation_pct": 80.3,
+      "unbudgeted_spend": 4556470.22
+    },
+    {
+      "group": "Austin Public Library",
+      "budget": 83692693.0,
+      "spend": 76523227.08,
+      "variance": -7169465.920000002,
+      "utilisation_pct": 79.2,
+      "unbudgeted_spend": 7238670.99
+    },
+    {
+      "group": "Austin Fleet Mobility Services",
+      "budget": 81400689.0,
+      "spend": 80827624.01,
+      "variance": -573064.9899999946,
+      "utilisation_pct": 91.4,
+      "unbudgeted_spend": 3338247.93
+    },
+    {
+      "group": "Austin Arts, Culture, Music & Entertainment",
+      "budget": 71193853.0,
+      "spend": 38901831.57,
+      "variance": -32292021.43,
+      "utilisation_pct": 51.5,
+      "unbudgeted_spend": 313940.5399999999
+    },
+    {
+      "group": "Austin Facilities Management",
+      "budget": 70665881.0,
+      "spend": 63318962.61,
+      "variance": -7346918.390000001,
+      "utilisation_pct": 73.1,
+      "unbudgeted_spend": 7687518.59
+    },
+    {
+      "group": "Austin Public Health",
+      "budget": 70339192.68,
+      "spend": 64389049.15,
+      "variance": -5950143.530000009,
+      "utilisation_pct": 78.3,
+      "unbudgeted_spend": 4893633.33
+    },
+    {
+      "group": "Austin Capital Delivery Services",
+      "budget": 65991023.0,
+      "spend": 53086029.25,
+      "variance": -12904993.75,
+      "utilisation_pct": 70.7,
+      "unbudgeted_spend": 5267527.859999999
+    },
+    {
+      "group": "Management Services",
+      "budget": 60518866.0,
+      "spend": 47522758.22,
+      "variance": -12996107.780000001,
+      "utilisation_pct": 66.2,
+      "unbudgeted_spend": 2070999.11
+    },
+    {
+      "group": "Austin Housing",
+      "budget": 55938052.0,
+      "spend": 21721143.61,
+      "variance": -34216908.39,
+      "utilisation_pct": 33.9,
+      "unbudgeted_spend": 493040.84999999986
+    },
+    {
+      "group": "Austin Municipal Court",
+      "budget": 39846643.0,
+      "spend": 38007277.99,
+      "variance": -1839365.009999998,
+      "utilisation_pct": 80.4,
+      "unbudgeted_spend": 4703793.49
+    },
+    {
+      "group": "Social Service Grants - HSO",
+      "budget": 38705288.0,
+      "spend": 23287388.59,
+      "variance": -15417899.41,
+      "utilisation_pct": 59.0,
+      "unbudgeted_spend": 0.0
+    },
+    {
+      "group": "Austin Economic Development",
+      "budget": 34434892.0,
+      "spend": 20590824.1,
+      "variance": -13844067.899999999,
+      "utilisation_pct": 59.2,
+      "unbudgeted_spend": -1676350.55
+    },
+    {
+      "group": "Austin City Attorney's Office",
+      "budget": 29930742.0,
+      "spend": 26901934.77,
+      "variance": -3028807.2300000004,
+      "utilisation_pct": 64.2,
+      "unbudgeted_spend": 7080328.15
+    },
+    {
+      "group": "Austin Animal Services",
+      "budget": 26243641.27,
+      "spend": 23538646.73,
+      "variance": -2704994.539999999,
+      "utilisation_pct": 80.3,
+      "unbudgeted_spend": 1967768.65
+    },
+    {
+      "group": "Social Service Grants - APH",
+      "budget": 25415420.0,
+      "spend": 19589570.07,
+      "variance": -5825849.93,
+      "utilisation_pct": 77.1,
+      "unbudgeted_spend": -354630.79
+    },
+    {
+      "group": "AW - Water CIPs",
+      "budget": 21925630.0,
+      "spend": 20006546.49,
+      "variance": -1919083.5100000016,
+      "utilisation_pct": 91.2,
+      "unbudgeted_spend": 0.0
+    },
+    {
+      "group": "Wireless Communication Services",
+      "budget": 21112598.0,
+      "spend": 17855944.41,
+      "variance": -3256653.59,
+      "utilisation_pct": 82.1,
+      "unbudgeted_spend": -258401.1499999999
+    },
+    {
+      "group": "Austin Homeless Strategies & Operations",
+      "budget": 20673082.0,
+      "spend": 11533886.74,
+      "variance": -9139195.26,
+      "utilisation_pct": 35.0,
+      "unbudgeted_spend": 4138819.3
+    },
+    {
+      "group": "Austin Forensic Science",
+      "budget": 15949216.0,
+      "spend": 13013696.77,
+      "variance": -2935519.2300000004,
+      "utilisation_pct": 69.0,
+      "unbudgeted_spend": 1560660.26
+    },
+    {
+      "group": "Mayor and Council",
+      "budget": 14426799.0,
+      "spend": 12277678.72,
+      "variance": -2149120.2799999993,
+      "utilisation_pct": 78.9,
+      "unbudgeted_spend": 897389.35
+    },
+    {
+      "group": "AW - Wastewater CIPs",
+      "budget": 13544667.0,
+      "spend": 9990163.62,
+      "variance": -3554503.380000001,
+      "utilisation_pct": 73.8,
+      "unbudgeted_spend": 0.0
+    },
+    {
+      "group": "Austin Planning",
+      "budget": 13449842.0,
+      "spend": 12241357.87,
+      "variance": -1208484.1300000008,
+      "utilisation_pct": 79.9,
+      "unbudgeted_spend": 1108985.94
+    },
+    {
+      "group": "Austin Convention&Visitors Bur",
+      "budget": 12913215.0,
+      "spend": 12913215.0,
+      "variance": 0.0,
+      "utilisation_pct": 100.0,
+      "unbudgeted_spend": 0.0
+    },
+    {
+      "group": "GG CIP-Miscellaneous",
+      "budget": 9340294.0,
+      "spend": 9340294.0,
+      "variance": 0.0,
+      "utilisation_pct": 100.0,
+      "unbudgeted_spend": 0.0
+    },
+    {
+      "group": "Austin Watershed Protection CIPs",
+      "budget": 8526447.0,
+      "spend": 8367413.85,
+      "variance": -159033.15000000037,
+      "utilisation_pct": 98.1,
+      "unbudgeted_spend": 0.0
+    },
+    {
+      "group": "Austin City Clerk's Office",
+      "budget": 7671881.0,
+      "spend": 6052829.5,
+      "variance": -1619051.5,
+      "utilisation_pct": 70.4,
+      "unbudgeted_spend": 427015.52999999997
+    },
+    {
+      "group": "Austin Convention Center CIPs",
+      "budget": 7000000.0,
+      "spend": 7000000.0,
+      "variance": 0.0,
+      "utilisation_pct": 100.0,
+      "unbudgeted_spend": 0.0
+    },
+    {
+      "group": "Social Service Grants - CC",
+      "budget": 6166090.0,
+      "spend": 5188637.01,
+      "variance": -977452.9900000002,
+      "utilisation_pct": 84.1,
+      "unbudgeted_spend": 0.0
+    },
+    {
+      "group": "Austin Small & Minority Business Resources",
+      "budget": 6157511.0,
+      "spend": 5622612.95,
+      "variance": -534898.0499999998,
+      "utilisation_pct": 71.5,
+      "unbudgeted_spend": 962225.87
+    },
+    {
+      "group": "Austin City Auditor's Office",
+      "budget": 5548299.0,
+      "spend": 5247488.63,
+      "variance": -300810.3700000001,
+      "utilisation_pct": 82.1,
+      "unbudgeted_spend": 651765.08
+    },
+    {
+      "group": "Social Service Grants - EDD",
+      "budget": 4066735.0,
+      "spend": 3564819.9400000004,
+      "variance": -501915.0599999996,
+      "utilisation_pct": 87.9,
+      "unbudgeted_spend": -448878.1
+    },
+    {
+      "group": "Austin Planning CIPs",
+      "budget": 1500000.0,
+      "spend": 1500000.0,
+      "variance": 0.0,
+      "utilisation_pct": 100.0,
+      "unbudgeted_spend": 0.0
+    },
+    {
+      "group": "Austin Transportation & Public Works CIPs",
+      "budget": 634959.0,
+      "spend": 91331.41,
+      "variance": -543627.59,
+      "utilisation_pct": 14.4,
+      "unbudgeted_spend": 0.0
+    },
+    {
+      "group": "AW - Reclaimed CIP",
+      "budget": 309231.0,
+      "spend": 0.0,
+      "variance": -309231.0,
+      "utilisation_pct": 0.0,
+      "unbudgeted_spend": 0.0
+    },
+    {
+      "group": "PW Mobility - CIPs",
+      "budget": 140328.0,
+      "spend": 140328.0,
+      "variance": 0.0,
+      "utilisation_pct": 100.0,
+      "unbudgeted_spend": 0.0
+    },
+    {
+      "group": "Austin Parks & Recreation CIPs",
+      "budget": 6625.0,
+      "spend": 6625.0,
+      "variance": 0.0,
+      "utilisation_pct": 100.0,
+      "unbudgeted_spend": 0.0
+    },
+    {
+      "group": "Austin Communications & Engagement",
+      "budget": 0.0,
+      "spend": 0.0,
+      "variance": 0.0,
+      "utilisation_pct": null,
+      "unbudgeted_spend": 0.0
+    },
+    {
+      "group": "Austin Housing - AHFC",
+      "budget": 0.0,
+      "spend": 0.0,
+      "variance": 0.0,
+      "utilisation_pct": null,
+      "unbudgeted_spend": 0.0
+    },
+    {
+      "group": "Austin Economic Development CIPs",
+      "budget": 0.0,
+      "spend": 0.0,
+      "variance": 0.0,
+      "utilisation_pct": null,
+      "unbudgeted_spend": 0.0
+    },
+    {
+      "group": "Austin Aviation CIPs",
+      "budget": 0.0,
+      "spend": 0.0,
+      "variance": 0.0,
+      "utilisation_pct": null,
+      "unbudgeted_spend": 0.0
+    },
+    {
+      "group": "Austin Resource Recovery CIPs",
+      "budget": 0.0,
+      "spend": 0.0,
+      "variance": 0.0,
+      "utilisation_pct": null,
+      "unbudgeted_spend": 0.0
+    },
+    {
+      "group": "Austin Transportation",
+      "budget": 0.0,
+      "spend": -1573983.25,
+      "variance": -1573983.25,
+      "utilisation_pct": null,
+      "unbudgeted_spend": -1573983.25
+    },
+    {
+      "group": "Information Security Office",
+      "budget": 0.0,
+      "spend": 0.0,
+      "variance": 0.0,
+      "utilisation_pct": null,
+      "unbudgeted_spend": 0.0
+    },
+    {
+      "group": "Office of Joint Emergency Communications",
+      "budget": 0.0,
+      "spend": 0.0,
+      "variance": 0.0,
+      "utilisation_pct": null,
+      "unbudgeted_spend": 0.0
+    },
+    {
+      "group": "Office of Real Estate Services CIP",
+      "budget": 0.0,
+      "spend": 32000000.0,
+      "variance": 32000000.0,
+      "utilisation_pct": null,
+      "unbudgeted_spend": 32000000.0
+    }
+  ],
+  "top_variance_categories": [
+    {
+      "group": "Regular wages - full-time",
+      "budget": 1096088089.0,
+      "spend": 812618932.21,
+      "variance": -283469156.78999996,
+      "utilisation_pct": 74.0
+    },
+    {
+      "group": "Personnel savings",
+      "budget": -150306937.0,
+      "spend": 0.0,
+      "variance": 150306937.0,
+      "utilisation_pct": null
+    },
+    {
+      "group": "Regular wages - Civil Services",
+      "budget": 380660631.0,
+      "spend": 259881454.78,
+      "variance": -120779176.22,
+      "utilisation_pct": 67.5
+    },
+    {
+      "group": "Grants to subrecipients",
+      "budget": 184848789.0,
+      "spend": 92299355.68,
+      "variance": -92549433.32,
+      "utilisation_pct": 48.0
+    },
+    {
+      "group": "Vacation pay",
+      "budget": 0.0,
+      "spend": 86427358.39,
+      "variance": 86427358.39,
+      "utilisation_pct": null
+    },
+    {
+      "group": "Trf to Airport CIP Fund",
+      "budget": 196000000.0,
+      "spend": 275000000.0,
+      "variance": 79000000.0,
+      "utilisation_pct": 140.3
+    },
+    {
+      "group": "Services-other",
+      "budget": 368355219.57,
+      "spend": 298794222.05,
+      "variance": -69560997.51999998,
+      "utilisation_pct": 80.0
+    },
+    {
+      "group": "Debt defeasance payment D/S funds",
+      "budget": 60670194.0,
+      "spend": 0.0,
+      "variance": -60670194.0,
+      "utilisation_pct": 0.0
+    },
+    {
+      "group": "Trf to Electric CIP Fund",
+      "budget": 347444627.0,
+      "spend": 289796220.48,
+      "variance": -57648406.51999998,
+      "utilisation_pct": 83.4
+    },
+    {
+      "group": "Trf to Airport Capital Fund",
+      "budget": 122221268.0,
+      "spend": 178122353.78,
+      "variance": 55901085.78,
+      "utilisation_pct": 145.7
+    },
+    {
+      "group": "Sick pay",
+      "budget": 1500.0,
+      "spend": 54359575.94,
+      "variance": 54358075.94,
+      "utilisation_pct": 3899.8
+    },
+    {
+      "group": "TRF CRF to Debt Defeasance",
+      "budget": 30000000.0,
+      "spend": 76619867.1,
+      "variance": 46619867.099999994,
+      "utilisation_pct": 100.0
+    }
+  ],
+  "top_variance_programs": [
+    {
+      "group": "Support Services",
+      "budget": 535391365.64,
+      "spend": 462972863.39,
+      "variance": -72418502.25,
+      "utilisation_pct": 74.2
+    },
+    {
+      "group": "Transfers, Debt Service, and Other Requirements",
+      "budget": 3162830205.0,
+      "spend": 3227551392.25,
+      "variance": 64721187.25,
+      "utilisation_pct": 100.1
+    },
+    {
+      "group": "Electric Cip Transfers To",
+      "budget": 223938407.0,
+      "spend": 166290000.0,
+      "variance": -57648407.0,
+      "utilisation_pct": 74.3
+    },
+    {
+      "group": "Housing",
+      "budget": 36675836.0,
+      "spend": 4110198.6799999997,
+      "variance": -32565637.32,
+      "utilisation_pct": 0.0
+    },
+    {
+      "group": "Employee Medical",
+      "budget": 221523556.0,
+      "spend": 243069078.20999998,
+      "variance": 21545522.20999998,
+      "utilisation_pct": 110.2
+    },
+    {
+      "group": "Customer Care",
+      "budget": 63306395.0,
+      "spend": 46304649.8,
+      "variance": -17001745.200000003,
+      "utilisation_pct": 74.0
+    },
+    {
+      "group": "Public Improvement District",
+      "budget": 50060654.0,
+      "spend": 33999698.3,
+      "variance": -16060955.700000003,
+      "utilisation_pct": 67.9
+    },
+    {
+      "group": "Cultural Education and Heritage Preservation",
+      "budget": 27980044.0,
+      "spend": 12292356.55,
+      "variance": -15687687.45,
+      "utilisation_pct": 38.9
+    },
+    {
+      "group": "Social Service Grants - HSO",
+      "budget": 38705288.0,
+      "spend": 23287388.59,
+      "variance": -15417899.41,
+      "utilisation_pct": 59.0
+    },
+    {
+      "group": "Power Generation, Market Operations & Resource Planning",
+      "budget": 181733357.0,
+      "spend": 167265929.98,
+      "variance": -14467427.02000001,
+      "utilisation_pct": 89.4
+    }
+  ],
+  "sql_checks": {
+    "totals_match": true,
+    "zero_budget_lines_match": true,
+    "department_count_matches": true,
+    "department_utilisation_matches": true,
+    "over_budget_lines_match": true,
+    "over_budget_total_matches": true
+  }
+}
